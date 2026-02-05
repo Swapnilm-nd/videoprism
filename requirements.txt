@@ -1,4 +1,4 @@
-numpy>=1.26
+numpy==1.26.4
 absl-py
 einops
 einshape
@@ -6,3 +6,7 @@ flax
 huggingface-hub
 sentencepiece
 tensorflow-cpu
+notebook
+ipykernel
+mediapy
+
